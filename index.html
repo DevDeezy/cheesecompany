@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--
+    Placeholder company name: Brindle & Bloom
+    To rename the creamery, replace the string "Brindle & Bloom" in this file.
+    The name is also called out in README.md. Shop details below are fictional.
+  -->
+  <title>Brindle & Bloom · Cheese for the counter</title>
+  <meta name="description" content="A tasting guide to the cheeses of Brindle & Bloom, a small Marrow Valley creamery. Read the board, then visit a shop. This site does not take orders.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f3eadc">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="icon-hard" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="13" fill="none" stroke="currentColor" stroke-width="1.75"/>
+      <path d="M24 24 L34.5 17.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-semi" viewBox="0 0 48 48">
+      <path d="M16 34 L24 13 L34 34 Z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-soft" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="13" fill="none" stroke="currentColor" stroke-width="1.75"/>
+      <circle cx="24" cy="24" r="8" fill="none" stroke="currentColor" stroke-width="1.75"/>
+    </symbol>
+    <symbol id="icon-fresh" viewBox="0 0 48 48">
+      <rect x="12" y="18" width="24" height="12" rx="6" fill="none" stroke="currentColor" stroke-width="1.75"/>
+    </symbol>
+    <symbol id="icon-blue" viewBox="0 0 48 48">
+      <path d="M15 34 L24 14 L35 34 Z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+      <circle cx="23.5" cy="25" r="2.1" fill="currentColor"/>
+      <circle cx="28.5" cy="29.5" r="1.8" fill="currentColor"/>
+      <circle cx="20" cy="30" r="1.6" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-washed" viewBox="0 0 48 48">
+      <rect x="13" y="16" width="22" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.75"/>
+      <path d="M16 23c2.2 1.6 3.4 1.6 5.2 0s3-1.6 5.2 0 3.2 1.6 5.2 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#top">
+        <svg class="logo-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+          <circle cx="18" cy="18" r="17" fill="#6E2C1E"/>
+          <circle cx="18" cy="18" r="8.5" fill="#F3D48A"/>
+          <path d="M18 18 L25.4 14.2 A8.5 8.5 0 0 0 18 9.5 Z" fill="#E2B15A"/>
+        </svg>
+        Brindle &amp; Bloom
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg class="icon-open" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+          <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <svg class="icon-close" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+          <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#board">The board</a></li>
+          <li><a href="#story">Our story</a></li>
+          <li><a href="#stores">Shops</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Marrow Valley creamery</p>
+          <h1 id="hero-title">Brindle &amp; Bloom</h1>
+          <p class="lede">We ripen a short board of farmhouse cheeses and cut them only at our counters. Use this page as a tasting map before you come in: what each wheel is like, and which shop keeps it.</p>
+          <div class="hero-actions">
+            <a class="button" href="#board">Explore the board</a>
+            <a class="button button-secondary" href="#stores">Find a shop</a>
+          </div>
+          <ul class="facts">
+            <li>
+              <span class="facts-value">12</span>
+              <span class="facts-label">cheeses on the board</span>
+            </li>
+            <li>
+              <span class="facts-value">4</span>
+              <span class="facts-label">shops in the valley</span>
+            </li>
+            <li>
+              <span class="facts-value">Counter</span>
+              <span class="facts-label">is the only place we cut</span>
+            </li>
+          </ul>
+        </div>
+        <figure class="hero-art">
+          <img src="assets/board.svg" width="640" height="560" alt="Still life of a clothbound wheel with a cut wedge, a blue cheese, a fresh goat round, figs, and grapes on a wooden board.">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="board" aria-labelledby="board-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Catalogue</p>
+          <h2 id="board-title">The board</h2>
+          <p>Twelve cheeses from the rooms behind the Brindleford shop. Filter by type, then ask for the one you want by name. What is ready changes with the make.</p>
+        </div>
+
+        <noscript>
+          <p class="noscript-note">Filtering needs JavaScript. Every cheese is listed below.</p>
+        </noscript>
+
+        <div class="filters" role="toolbar" aria-label="Filter cheeses by type" aria-controls="cheese-grid">
+          <button class="chip is-active" type="button" aria-pressed="true" data-filter="all">All</button>
+          <button class="chip" type="button" aria-pressed="false" data-filter="hard">Hard</button>
+          <button class="chip" type="button" aria-pressed="false" data-filter="semi-hard">Semi-hard</button>
+          <button class="chip" type="button" aria-pressed="false" data-filter="soft">Soft</button>
+          <button class="chip" type="button" aria-pressed="false" data-filter="fresh">Fresh</button>
+          <button class="chip" type="button" aria-pressed="false" data-filter="blue">Blue</button>
+          <button class="chip" type="button" aria-pressed="false" data-filter="washed">Washed rind</button>
+        </div>
+        <p id="filter-status" class="result-count" aria-live="polite">Showing 12 cheeses · All</p>
+        <p id="catalogue-empty" class="empty" hidden>Nothing in this group is on the board right now.</p>
+
+        <div class="cheese-grid" id="cheese-grid">
+          <article class="cheese-card" data-type="hard">
+            <div class="card-top">
+              <span class="mark" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#icon-hard"/></svg></span>
+              <p class="meta"><span class="visually-hidden">Type and milk: </span>Hard · Cow’s milk</p>
+            </div>
+            <h3>Plover Reserve</h3>
+            <p class="origin"><span class="visually-hidden">Origin and style: </span>Clothbound Cheddar-style · Brindleford cellar</p>
+            <p class="notes"><span class="visually-hidden">Flavour and texture: </span>Eighteen months in cloth. Hazelnut, warm broth, and a clean lactic tang, with a few crystals that catch the knife. The paste is firm and a little flaky at the heel, still moist at the core.</p>
+            <div class="pair-block">
+              <p class="pair-label">Suggested pairings</p>
+              <ul class="pairings">
+                <li>Russet apple</li>
+                <li>Orchard chutney</li>
+                <li>Brown ale</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="cheese-card" data-type="semi-hard">
+            <div class="card-top">
+              <span class="mark" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#icon-semi"/></svg></span>
+              <p class="meta"><span class="visually-hidden">Type and milk: </span>Semi-hard · Cow’s milk</p>
+            </div>
+            <h3>Copper Wheel</h3>
+            <p class="origin"><span class="visually-hidden">Origin and style: </span>Aged Gouda-style · waxed in the Marrow rooms</p>
+            <p class="notes"><span class="visually-hidden">Flavour and texture: </span>Two years under wax. Butterscotch and browned butter, lightly salted, with a dense fudge-like paste that breaks into warm shards.</p>
+            <div class="pair-block">
+              <p class="pair-label">Suggested pairings</p>
+              <ul class="pairings">
+                <li>Wholegrain mustard</li>
+                <li>Rye cracker</li>
+                <li>Dark beer</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="cheese-card" data-type="hard">
+            <div class="card-top">
+              <span class="mark" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#icon-hard"/></svg></span>
+              <p class="meta"><span class="visually-hidden">Type and milk: </span>Hard · Cow’s milk</p>
+            </div>
+            <h3>Ember Alpine</h3>
+            <p class="origin"><span class="visually-hidden">Origin and style: </span>Alpine-style · brine-washed rind</p>
+            <p class="notes"><span class="visually-hidden">Flavour and texture: </span>Washed in brine through a long, cool season. Toasted hazelnut and sweet onion, savoury enough to melt into silk. Dry enough to grate, supple enough to slice.</p>
+            <div class="pair-block">
+              <p class="pair-label">Suggested pairings</p>
+              <ul class="pairings">
+                <li>Waxy potato</li>
+                <li>Cured ham</li>
+                <li>Dry Riesling</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="cheese-card" data-type="soft">
+            <div class="card-top">
+              <span class="mark" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#icon-soft"/></svg></span>
+              <p class="meta"><span class="visually-hidden">Type and milk: </span>Soft · Cow’s milk</p>
+            </div>
+            <h3>Bloom Wheel</h3>
+            <p class="origin"><span class="visually-hidden">Origin and style: </span>Brie-style bloomy rind · turned by hand</p>
+            <p class="notes"><span class="visually-hidden">Flavour and texture: </span>A young bloomy rind, turned by hand. Mushroom, cultured butter, and a little warm hay. The coat is velvety; the paste slumps rather than runs.</p>
+            <div class="pair-block">
+              <p class="pair-label">Suggested pairings</p>
+              <ul class="pairings">
+                <li>Ripe pear</li>
+                <li>Chestnut honey</li>
+                <li>Sparkling wine</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="cheese-card" data-type="soft">
+            <div class="card-top">
+              <span class="mark" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#icon-soft"/></svg></span>
+              <p class="meta"><span class="visually-hidden">Type and milk: </span>Soft · Cow’s milk</p>
+            </div>
+            <h3>Orchard Round</h3>
+            <p class="origin"><span class="visually-hidden">Origin and style: </span>Camembert-style · ripened on straw mats</p>
+            <p class="notes"><span class="visually-hidden">Flavour and texture: </span>Ripened until the heart softens. Garlic-mushroom and sweet cream, with a gentle farmyard note. Cut it warm and the centre puddles onto the board.</p>
+            <div class="pair-block">
+              <p class="pair-label">Suggested pairings</p>
+              <ul class="pairings">
+                <li>Warm baguette</li>
+                <li>Sharp apple</li>
+                <li>Dry cider</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="cheese-card" data-type="fresh">
+            <div class="card-top">
+              <span class="mark" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#icon-fresh"/></svg></span>
+              <p class="meta"><span class="visually-hidden">Type and milk: </span>Fresh · Goat’s milk</p>
+            </div>
+            <h3>Marigold Log</h3>
+            <p class="origin"><span class="visually-hidden">Origin and style: </span>Fresh goat log · Plover Mead milk</p>
+            <p class="notes"><span class="visually-hidden">Flavour and texture: </span>A fresh goat cheese rolled in marigold petals. Lemon zest, yoghurt, and a clean white-pepper finish. Spreadable, slightly chalky in the centre.</p>
+            <div class="pair-block">
+              <p class="pair-label">Suggested pairings</p>
+              <ul class="pairings">
+                <li>Roast beet</li>
+                <li>Thyme honey</li>
+                <li>Sourdough</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="cheese-card" data-type="fresh">
+            <div class="card-top">
+              <span class="mark" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#icon-fresh"/></svg></span>
+              <p class="meta"><span class="visually-hidden">Type and milk: </span>Fresh · Cow’s whey</p>
+            </div>
+            <h3>Linen Basket</h3>
+            <p class="origin"><span class="visually-hidden">Origin and style: </span>Basket ricotta · whey from the cheddar vat</p>
+            <p class="notes"><span class="visually-hidden">Flavour and texture: </span>Whey from the cheddar make, drained overnight in linen. Warm milk, a faint sweetness, and a fine, cloud-like grain. Barely salted.</p>
+            <div class="pair-block">
+              <p class="pair-label">Suggested pairings</p>
+              <ul class="pairings">
+                <li>Black fig</li>
+                <li>Lemon zest</li>
+                <li>Cracked pepper</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="cheese-card" data-type="fresh">
+            <div class="card-top">
+              <span class="mark" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#icon-fresh"/></svg></span>
+              <p class="meta"><span class="visually-hidden">Type and milk: </span>Fresh · Sheep’s and goat’s milk</p>
+            </div>
+            <h3>Saltmarsh</h3>
+            <p class="origin"><span class="visually-hidden">Origin and style: </span>Brined, feta-style · kept in whey</p>
+            <p class="notes"><span class="visually-hidden">Flavour and texture: </span>Blocks kept in whey brine. Bright, saline, and lemony. The crumb holds its shape on a plate and softens if it is warmed.</p>
+            <div class="pair-block">
+              <p class="pair-label">Suggested pairings</p>
+              <ul class="pairings">
+                <li>Ripe tomato</li>
+                <li>Olive oil</li>
+                <li>Watermelon</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="cheese-card" data-type="blue">
+            <div class="card-top">
+              <span class="mark" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#icon-blue"/></svg></span>
+              <p class="meta"><span class="visually-hidden">Type and milk: </span>Blue · Cow’s milk</p>
+            </div>
+            <h3>Wheyward Blue</h3>
+            <p class="origin"><span class="visually-hidden">Origin and style: </span>Stilton-style blue · cool room</p>
+            <p class="notes"><span class="visually-hidden">Flavour and texture: </span>Pierced and kept in the cool room. Cocoa, salt, and a seam of sweet cream between the veins. Crumbly at the edge, fudgy where the blue is thick.</p>
+            <div class="pair-block">
+              <p class="pair-label">Suggested pairings</p>
+              <ul class="pairings">
+                <li>Walnut</li>
+                <li>Dried fig</li>
+                <li>Port</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="cheese-card" data-type="washed">
+            <div class="card-top">
+              <span class="mark" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#icon-washed"/></svg></span>
+              <p class="meta"><span class="visually-hidden">Type and milk: </span>Washed rind · Cow’s milk</p>
+            </div>
+            <h3>Nightshade</h3>
+            <p class="origin"><span class="visually-hidden">Origin and style: </span>Raclette-style · washed-rind room</p>
+            <p class="notes"><span class="visually-hidden">Flavour and texture: </span>A washed rind with a melt in mind. Steamed onion, roasted yeast, and a coat that covers a potato without greasing the plate. The paste is supple and faintly elastic.</p>
+            <div class="pair-block">
+              <p class="pair-label">Suggested pairings</p>
+              <ul class="pairings">
+                <li>New potato</li>
+                <li>Cornichon</li>
+                <li>Pickled onion</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="cheese-card" data-type="washed">
+            <div class="card-top">
+              <span class="mark" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#icon-washed"/></svg></span>
+              <p class="meta"><span class="visually-hidden">Type and milk: </span>Washed rind · Cow’s milk</p>
+            </div>
+            <h3>Cinder Square</h3>
+            <p class="origin"><span class="visually-hidden">Origin and style: </span>Washed-rind square, Taleggio-style · warm room</p>
+            <p class="notes"><span class="visually-hidden">Flavour and texture: </span>A square with a rind the colour of baked clay. Stone fruit, broth, and a frank aroma that quietens on the palate. The paste gives under a thumb.</p>
+            <div class="pair-block">
+              <p class="pair-label">Suggested pairings</p>
+              <ul class="pairings">
+                <li>Soft polenta</li>
+                <li>Wildflower honey</li>
+                <li>Barley wine</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="cheese-card" data-type="semi-hard">
+            <div class="card-top">
+              <span class="mark" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#icon-semi"/></svg></span>
+              <p class="meta"><span class="visually-hidden">Type and milk: </span>Semi-hard · Sheep’s milk</p>
+            </div>
+            <h3>Heather Tomme</h3>
+            <p class="origin"><span class="visually-hidden">Origin and style: </span>Natural-rind sheep tomme · East Weir milk</p>
+            <p class="notes"><span class="visually-hidden">Flavour and texture: </span>A natural grey rind and a sheep’s-milk paste. Meadow grass, a touch of lanolin, and browned butter. Smooth and a little oily, with a clean finish.</p>
+            <div class="pair-block">
+              <p class="pair-label">Suggested pairings</p>
+              <ul class="pairings">
+                <li>Quince paste</li>
+                <li>Toasted hazelnut</li>
+                <li>Sweet white wine</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="story" aria-labelledby="story-title">
+      <div class="container story-grid">
+        <div class="story-copy">
+          <p class="eyebrow">Our story</p>
+          <h2 id="story-title">Ripe in the valley, cut at the counter.</h2>
+          <p>Brindle &amp; Bloom started in 2014, in a rented cellar under a bakery in Brindleford. The first board was six wheels, a trestle table, and a Saturday queue that reached the stairs. We still ripen downstairs. We still cut cheese only across a counter.</p>
+          <p>Milk comes from three Marrow Valley farms — Plover Mead, Bramble Holt, and East Weir — and is made in small vats, one style at a time. Two rooms sit behind the Brindleford shop: a cool room for clothbound wheels and blues, and a warmer room where washed rinds are turned and brushed.</p>
+          <p>This page is the board you would read while you wait. It describes what each cheese is like. It is not a shop window. If a cheese sounds right, ask for it by name. The make changes with the week, and the people at the counter know which wheels are ready.</p>
+          <figure class="pullquote">
+            <blockquote>
+              <p>We would rather cut you a sliver and talk you out of the wrong wedge than let a picture decide.</p>
+            </blockquote>
+            <figcaption>Said at the Brindleford counter</figcaption>
+          </figure>
+        </div>
+        <aside class="story-panel">
+          <h3>From milk to counter</h3>
+          <ol class="steps">
+            <li>
+              <p class="step-title">Milk</p>
+              <p>Collected the morning after it is drawn, from herds we can walk to.</p>
+            </li>
+            <li>
+              <p class="step-title">Make</p>
+              <p>Small vats, one style at a time, salted by hand.</p>
+            </li>
+            <li>
+              <p class="step-title">Affinage</p>
+              <p>Turned, brushed, or pierced until the texture on the card is the one you taste.</p>
+            </li>
+            <li>
+              <p class="step-title">The counter</p>
+              <p>The only place a wedge is cut. We do not ship cheese from this site.</p>
+            </li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="visit-wrap" aria-labelledby="visit-title">
+      <div class="container">
+        <div class="visit">
+          <p class="eyebrow">Visit us</p>
+          <h2 id="visit-title">Come to the counter.</h2>
+          <p>The notes above are a guide. The shops below are where a piece is actually cut for you. Choose a counter and come in person.</p>
+          <a class="button button-light" href="#stores">See the shops</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stores" aria-labelledby="stores-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Shops</p>
+          <h2 id="stores-title">Where to find the board</h2>
+          <p>Four counters in the Marrow Valley. Names, addresses, opening hours, and telephone numbers are fictional placeholders, not real businesses.</p>
+        </div>
+        <div class="store-grid">
+          <article class="store">
+            <p class="store-kicker">Brindleford</p>
+            <h3>Marrow Lane</h3>
+            <p class="store-note">The flagship counter, above the cellars.</p>
+            <address>
+              14 Marrow Lane<br>
+              Brindleford<br>
+              MV1 2BB
+            </address>
+            <dl>
+              <dt>Opening hours</dt>
+              <dd>Tuesday to Saturday, 9am–6pm</dd>
+              <dd>Sunday, 10am–4pm</dd>
+              <dd>Monday, closed</dd>
+              <dt>Phone</dt>
+              <dd><a href="tel:+441632960140">01632 960140</a></dd>
+            </dl>
+          </article>
+
+          <article class="store">
+            <p class="store-kicker">Port Elling</p>
+            <h3>The Quay Counter</h3>
+            <p class="store-note">A harbour-front counter for the afternoon board.</p>
+            <address>
+              8 Saltwharf<br>
+              Port Elling<br>
+              MV4 8CD
+            </address>
+            <dl>
+              <dt>Opening hours</dt>
+              <dd>Monday to Saturday, 8:30am–5:30pm</dd>
+              <dd>Sunday, closed</dd>
+              <dt>Phone</dt>
+              <dd><a href="tel:+441632960221">01632 960221</a></dd>
+            </dl>
+          </article>
+
+          <article class="store">
+            <p class="store-kicker">Wendle</p>
+            <h3>North Arcade Stall</h3>
+            <p class="store-note">A market stall with the week’s softer cheeses.</p>
+            <address>
+              Stall 12, North Arcade<br>
+              Wendle Market<br>
+              MV6 3EF
+            </address>
+            <dl>
+              <dt>Opening hours</dt>
+              <dd>Wednesday to Saturday, 9am–5pm</dd>
+              <dd>Sunday to Tuesday, closed</dd>
+              <dt>Phone</dt>
+              <dd><a href="tel:+441632960388">01632 960388</a></dd>
+            </dl>
+          </article>
+
+          <article class="store">
+            <p class="store-kicker">Kettleford</p>
+            <h3>The Cellar Room</h3>
+            <p class="store-note">A small evening counter beside the maturing room.</p>
+            <address>
+              2 Cooper’s Yard<br>
+              Kettleford<br>
+              MV9 1GH
+            </address>
+            <dl>
+              <dt>Opening hours</dt>
+              <dd>Thursday to Sunday, 11am–7pm</dd>
+              <dd>Monday to Wednesday, closed</dd>
+              <dt>Phone</dt>
+              <dd><a href="tel:+441632960454">01632 960454</a></dd>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Brindle &amp; Bloom</p>
+        <p>A tasting guide for our counters. This site does not take orders.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#board">The board</a></li>
+          <li><a href="#story">Our story</a></li>
+          <li><a href="#stores">Shops</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-base">
+      <p>Fictional creamery. Shop details are placeholders.</p>
+      <p>© 2026 Brindle &amp; Bloom</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
